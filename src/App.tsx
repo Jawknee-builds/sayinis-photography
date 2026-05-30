@@ -5,17 +5,17 @@ import './index.css';
 
 const heroSlides = [
   {
-    src: 'https://images.unsplash.com/photo-1519225495810-758b631f1a15?auto=format&fit=crop&q=90&w=2000',
+    src: '/hero-bg.png',
     label: 'Wedding Photography · Hyderabad',
     title: 'Moments That\nLast Forever',
   },
   {
-    src: 'https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?auto=format&fit=crop&q=90&w=2000',
+    src: '/couple-chowmahalla-palace.png',
     label: 'Portrait Sessions · Studio & Outdoor',
     title: 'Every Frame\nTells a Story',
   },
   {
-    src: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&q=90&w=2000',
+    src: '/grand-reception-venue.png',
     label: 'South Indian Weddings · Premium Coverage',
     title: 'The Art of\nYour Legacy',
   },
@@ -24,30 +24,27 @@ const heroSlides = [
 type Photo = { src: string; cat: string; label: string; tall?: boolean };
 
 const allPhotos: Photo[] = [
-  // Weddings — real photography from Unsplash
-  { src: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Heritage Wedding' },
-  { src: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Bridal Portrait', tall: true },
-  { src: 'https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Sacred Vows' },
-  { src: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Royal Reception', tall: true },
-  { src: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Grand Celebrations' },
-  { src: 'https://images.unsplash.com/photo-1562788869-4ed32648eb72?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Couple Portraits' },
-  { src: 'https://images.unsplash.com/photo-1519225495810-758b631f1a15?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Sangeet Night', tall: true },
-  { src: 'https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Reception Gala' },
-  { src: 'https://images.unsplash.com/photo-1460978812857-470ed1c77af0?auto=format&fit=crop&q=80&w=800', cat: 'weddings', label: 'Flower Ceremony' },
-  // Portraits — professional photography
-  { src: 'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&q=80&w=800', cat: 'portraits', label: 'Editorial Portrait', tall: true },
-  { src: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800', cat: 'portraits', label: 'Studio Portrait' },
-  { src: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=800', cat: 'portraits', label: 'Corporate Headshot' },
-  { src: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&q=80&w=800', cat: 'portraits', label: 'Lifestyle Portrait', tall: true },
-  { src: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&q=80&w=800', cat: 'portraits', label: 'Fine Art Portrait' },
-  { src: 'https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&q=80&w=800', cat: 'portraits', label: 'Natural Light Portrait' },
-  // Events — large format celebrations
-  { src: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&q=80&w=800', cat: 'events', label: 'Grand Gala', tall: true },
-  { src: 'https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&q=80&w=800', cat: 'events', label: 'Brand Event' },
-  { src: 'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&q=80&w=800', cat: 'events', label: 'Corporate Summit' },
-  { src: 'https://images.unsplash.com/photo-1548013146-72479768bbaa?auto=format&fit=crop&q=80&w=800', cat: 'events', label: 'City at Dusk' },
-  { src: 'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&q=80&w=800', cat: 'events', label: 'Concert & Live', tall: true },
-  { src: 'https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&q=80&w=800', cat: 'events', label: 'Celebration Night' },
+  // Weddings
+  { src: '/portfolio-1.png', cat: 'weddings', label: 'Heritage Wedding' },
+  { src: '/portfolio-wed-5.png', cat: 'weddings', label: 'Bridal Portrait', tall: true },
+  { src: '/portfolio-wed-6.png', cat: 'weddings', label: 'Sacred Vows' },
+  { src: '/portfolio-wed-7.png', cat: 'weddings', label: 'Royal Reception', tall: true },
+  { src: '/portfolio-wed-8.png', cat: 'weddings', label: 'Grand Celebrations' },
+  { src: '/portfolio-wed-9.png', cat: 'weddings', label: 'Couple Portraits' },
+  { src: '/portfolio-wed-10.png', cat: 'weddings', label: 'Sangeet Night', tall: true },
+  { src: '/sangeet-wide-stage.png', cat: 'weddings', label: 'Reception Gala' },
+  { src: '/wedding-jewelry-tray-luxury.png', cat: 'weddings', label: 'Flower Ceremony' },
+  // Portraits
+  { src: '/portfolio-port-1.png', cat: 'portraits', label: 'Editorial Portrait', tall: true },
+  { src: '/portfolio-port-2.png', cat: 'portraits', label: 'Studio Portrait' },
+  { src: '/portfolio-2.png', cat: 'portraits', label: 'Corporate Headshot' },
+  { src: '/portfolio-3.png', cat: 'portraits', label: 'Lifestyle Portrait', tall: true },
+  { src: '/portfolio-4.png', cat: 'portraits', label: 'Fine Art Portrait' },
+  { src: '/guest-reactions-joy.png', cat: 'portraits', label: 'Natural Light Portrait' },
+  // Events
+  { src: '/portfolio-comm-1.png', cat: 'events', label: 'Grand Gala', tall: true },
+  { src: '/portfolio-comm-2.png', cat: 'events', label: 'Brand Event' },
+  { src: '/photographer-parallax.png', cat: 'events', label: 'Corporate Summit' },
 ];
 
 const testimonials = [
@@ -258,7 +255,7 @@ const App = () => {
                 <img
                   src={photo.src}
                   alt={photo.label}
-                  loading={i < 6 ? 'eager' : 'lazy'}
+                  decoding="async"
                   style={{ aspectRatio: photo.tall ? '2/3' : '4/3' }}
                 />
                 <div className="masonry-item-overlay">
